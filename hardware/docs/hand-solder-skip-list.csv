@@ -1,0 +1,10 @@
+位号,值,封装,立创编号,处理方式,说明
+C15,22pF,C_0402_1005Metric,C1555,不贴（预留）,预留，先不贴
+C16,22pF,C_0402_1005Metric,C1555,不贴（预留）,预留，先不贴
+C17,22pF,C_0402_1005Metric,C1555,不贴（预留）,预留，先不贴
+J2,BAT,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,,自己手焊,PH2.0 卧式，手焊。插之前用万用表确认电池插头红线对 +
+J3,SPK,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,,自己手焊,喇叭 PH2.0，手焊
+J4,SW,PinHeader_1x02_P2.54mm_Vertical,,自己手焊,电源按钮（自锁），手焊线
+J5,POGO,PinHeader_1x02_P2.54mm_Vertical,,自己手焊,磁吸充电座（红=1 VBUS，黑=2 GND），手焊线
+J6,EXP,PinHeader_1x06_P2.54mm_Vertical,,自己手焊,扩展焊盘，以后飞线用（不焊排针）
+JP1,BOOT,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,,自己手焊,备用：自动下载失灵时，用镊子短接这两个焊盘再上电
